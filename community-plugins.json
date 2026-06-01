@@ -30420,5 +30420,12 @@
     "author": "gionzi",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Aggregates all incomplete tasks from the vault into a monthly timeline view with in-place date editing and write-back to source notes.",
     "repo": "giacomoleonzi/vault-task-planner-obsidian"
+  },
+  {
+    "id": "dual-todo-board",
+    "name": "Dual Todo Board",
+    "author": "cuihaichen",
+    "description": "Show prioritized Markdown tasks beside the source editor.",
+    "repo": "kishimotoindb/dual-todo-board"
   }
 ]
